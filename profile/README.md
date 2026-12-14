@@ -20,4 +20,4 @@ Phone Harness lets Claude Code, Codex, or any agent use a real phone: scroll, ta
 - **[mcp](https://github.com/phone-harness/mcp)**: the hosted MCP server, which connects any MCP client to real iPhones and Androids.
 - **[Phone Harness Cloud](https://phone-harness.com/dashboard?utm_source=github&utm_medium=org-profile&utm_campaign=cloud)**: cloud iPhones and Androids for your agent, no phone of your own needed.
 
-[Docs](https://phone-harness.com/docs?utm_source=github&utm_medium=org-profile&utm_campaign=docs) · [Website](https://phone-harness.com?utm_source=github&utm_medium=org-profile&utm_campaign=website) · [X](https://x.com/phone_harness) · [Discord](https://discord.gg/7FwGsjvjS) · [LinkedIn](https://www.linkedin.com/company/phone-harness)
+[Docs](https://phone-harness.com/docs?utm_source=github&utm_medium=org-profile&utm_campaign=docs) · [Website](https://phone-harness.com?utm_source=github&utm_medium=org-profile&utm_campaign=website) · [X](https://x.com/phone_harness) · [Discord](https://discord.gg/HHuVTPVRc4) · [LinkedIn](https://www.linkedin.com/company/phone-harness)
